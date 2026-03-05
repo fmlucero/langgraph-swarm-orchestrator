@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+langsmith
+python-dotenv
+pandas
